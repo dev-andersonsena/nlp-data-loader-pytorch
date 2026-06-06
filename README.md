@@ -1,1 +1,3 @@
 # nlp-data-loader-pytorch
+
+This project explores the complete workflow of loading, preprocessing, and batching textual data for Natural Language Processing applications using PyTorch. It covers custom Dataset creation, DataLoader configuration, dynamic sequence handling, tokenization, padding strategies, and efficient batch collation techniques commonly used in machine translation and language modeling systems.
